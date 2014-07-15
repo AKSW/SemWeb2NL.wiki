@@ -1,9 +1,35 @@
+### About
 Triple2NL allows for converting triples into natural language.
+### Example
+Suppose we have the following triples in [Turtle syntax](http://www.w3.org/TR/turtle/)
+``` xml
+@prefix : <http://dbpedia.org/resource/>
+@prefix dbo: <http://dbpedia.org/ontology/>
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 
-Suppose we have the triple
-`<http://dbpedia.org/resource/Albert_Einstein> <http://dbpedia.org/ontology/birthPlace> <http://dbpedia.org/resource/Ulm>`
+:Albert_Einstein dbo:birthPlace :Ulm;
+                 dbo:birthDate "1879-03-14"^^xsd:date.
 
-We can run the code
+```
+Triple2NL will convert the first triple into
+> Albert Einstein's birth place is Ulm.
+
+and the second one into
+
+> Albert Einstein's birth date is March 14, 1879.
+
+### Setup
+
+#### From Source
+To install Triple2NL you need to download it via [Git](http://en.wikipedia.org/wiki/Git_(software)) and install it via [Maven](http://maven.apache.org/).
+```shell
+git clone https://github.com/AKSW/SemWeb2NL.git
+cd Triple2NL
+mvn clean install
+```
+#### Maven
+
+
 ### Usage
 ``` java
 //create the triple we want to convert by using JENA API
@@ -11,6 +37,7 @@ Triple t = Triple.create(
 			 NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
 			 NodeFactory.createURI("http://dbpedia.org/ontology/birthPlace"),
 			 NodeFactory.createURI("http://dbpedia.org/resource/Ulm"));
+
 //set up the SPARQL endpoint, in our case it's DBpedia
 SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 
