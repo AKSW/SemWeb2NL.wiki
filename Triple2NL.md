@@ -7,16 +7,25 @@ Suppose we have the following triples in [Turtle syntax](http://www.w3.org/TR/tu
 @prefix dbo: <http://dbpedia.org/ontology/>
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 
-:Albert_Einstein dbo:birthPlace :Ulm;
+:Albert_Einstein a dbo:Scientist;
+                 dbo:birthPlace :Ulm;
                  dbo:birthDate "1879-03-14"^^xsd:date.
 
 ```
 Triple2NL will convert the first triple into
+> Albert Einstein is a scientist.
+
+the second one into
+
 > Albert Einstein's birth place is Ulm.
 
-and the second one into
+and the last one into
 
 > Albert Einstein's birth date is March 14, 1879.
+
+There is also a preliminary feature to convert all triples at once, which results in
+
+> Albert Einstein is a scientist, whose's birth place is Ulm and whose's birth date is March 14, 1879.
 
 ### Setup
 
@@ -24,8 +33,16 @@ and the second one into
 To install Triple2NL you need to download it via [Git](http://en.wikipedia.org/wiki/Git_(software)) and install it via [Maven](http://maven.apache.org/).
 ```bash
 git clone https://github.com/AKSW/SemWeb2NL.git
-cd Triple2NL
+cd SemWeb2NL
 mvn clean install
+```
+Afterwards you have to add the dependency to your pom.xml
+```xml
+<dependency>
+  <groupId>org.aksw</groupId>
+  <artifactId>Triple2NL</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+</dependency>
 ```
 #### Using Maven Release
 <span>1</span>. Add AKSW Maven repository to your pom.xml
