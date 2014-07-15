@@ -28,7 +28,7 @@ cd Triple2NL
 mvn clean install
 ```
 #### Using Maven Release
-<span>1</span>. Add AKSW Maven repository to pom.xml
+<span>1</span>. Add AKSW Maven repository to your pom.xml
 ```xml
 <repository>
   <id>maven.aksw.internal</id>
@@ -36,12 +36,12 @@ mvn clean install
   <url>http://maven.aksw.org/archiva/repository/internal</url>
 </repository>
 ```
- <span>2</span>. Add dependency to pom.xml
+ <span>2</span>. Add dependency to your pom.xml
 ```xml
 <dependency>
   <groupId>org.aksw</groupId>
-  <artifactId>REX</artifactId>
-  <version>1.0</version>
+  <artifactId>Triple2NL</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
 </dependency>
 ```
 
