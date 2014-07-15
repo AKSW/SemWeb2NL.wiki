@@ -23,7 +23,7 @@ and the last one into
 
 > Albert Einstein's birth date is March 14, 1879.
 
-There is also a preliminary feature to convert all triples at once, which results in
+There is also the (very preliminary) option to convert all triples at once, which results in
 
 > Albert Einstein is a scientist, whose's birth place is Ulm and whose's birth date is March 14, 1879.
 
