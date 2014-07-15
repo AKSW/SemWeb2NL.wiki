@@ -7,7 +7,8 @@ We can run the code
 ### Usage
 ``` java
 //create the triple we want to convert by using JENA API
-Triple t = Triple.create(NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
+Triple t = Triple.create(
+			 NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
 			 NodeFactory.createURI("http://dbpedia.org/ontology/birthPlace"),
 			 NodeFactory.createURI("http://dbpedia.org/resource/Ulm"));
 //set up the SPARQL endpoint, in our case it's DBpedia
