@@ -43,9 +43,6 @@ SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 //create the verbalizer used to generate the textual summarization
 Verbalizer verbalizer = new Verbalizer(endpoint);
 
-//define the class of the entity
-NamedClass cls = new NamedClass("http://dbpedia.org/ontology/Scientist");
-
 //define the entity to summarize
 Individual ind = new Individual("http://dbpedia.org/resource/Albert_Einstein");
 
