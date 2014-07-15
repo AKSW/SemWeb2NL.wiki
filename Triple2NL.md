@@ -1,7 +1,7 @@
 ### About
 Triple2NL allows for converting triples into natural language.
 ### Example
-Suppose we have the following triples in [Turtle syntax](http://www.w3.org/TR/turtle/)
+Suppose we have the following triples about a famous theoretical physicist in [Turtle syntax](http://www.w3.org/TR/turtle/)
 ``` xml
 @prefix : <http://dbpedia.org/resource/>
 @prefix dbo: <http://dbpedia.org/ontology/>
