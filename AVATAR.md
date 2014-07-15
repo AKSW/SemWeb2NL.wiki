@@ -36,3 +36,25 @@ Afterwards you have to add the dependency to your pom.xml
 </dependency>
 ```
 ### Usage
+``` java
+//create the triple we want to convert by using JENA API
+Triple t = Triple.create(
+			 NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
+			 NodeFactory.createURI("http://dbpedia.org/ontology/birthPlace"),
+			 NodeFactory.createURI("http://dbpedia.org/resource/Ulm"));
+
+//set up the SPARQL endpoint, in our case it's DBpedia
+SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
+
+//create the triple converter
+Verbalizer verbalizer = new Verbalizer(endpoint);
+
+//define the class of the entity
+NamedClass cls = new NamedClass("http://dbpedia.org/ontology/Scientist");
+
+//define the entity to summarize
+Individual ind = new Individual("http://dbpedia.org/resource/Albert_Einstein");
+
+//compute summarization of the entity and verbalize it
+String summary = verbalizer.summarize(ind);
+```
