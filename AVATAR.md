@@ -2,6 +2,10 @@
 AVATAR provides entity summarization and its verbalization.
 ### Example
 
+Supposed we want to summarize the information about [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein), a famous theoretical physicist, and use [DBpedia](http://dbpedia.org/resource/Albert_Einstein) as knowledge base. The summarization would be as follows
+
+> Albert Einstein is a scientist. His death date is April 16, 1955. This scientists' birth places are Ulm, Baden - Württemberg, German Empire and Kingdom of Württemberg. His birth date is March 12, 1879. His field is Physics.
+
 ### Installation
 #### From Source
 To install AVATAR you need to download it via [Git](http://en.wikipedia.org/wiki/Git_(software)) and install it via [Maven](http://maven.apache.org/).
