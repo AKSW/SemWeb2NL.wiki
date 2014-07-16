@@ -1,15 +1,11 @@
-### About the project
+#### About the project
 
-### Team
+#### Team
 
-### Modules
+#### Modules
+* [[Triple2NL]]
+* [[SPARQL2NL]]
+* [[AVATAR]]
+* [[ASSESS]]
 
-[[Triple2NL]]
-
-[[SPARQL2NL]]
-
-[[AVATAR]]
-
-[[ASSESS]]
-
-### Licenses
+#### Licenses
