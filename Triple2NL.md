@@ -56,7 +56,7 @@ Afterwards you have to add the dependency to your pom.xml
  <span>2</span>. Add dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw</groupId>
+  <groupId>org.aksw.semweb2nl</groupId>
   <artifactId>Triple2NL</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 </dependency>
