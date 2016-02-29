@@ -17,7 +17,7 @@ mvn clean install
 Afterwards you have to add the dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw</groupId>
+  <groupId>org.aksw.semweb2nl</groupId>
   <artifactId>AVATAR</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 </dependency>
@@ -28,7 +28,7 @@ Afterwards you have to add the dependency to your pom.xml
 <repository>
   <id>maven.aksw.internal</id>
   <name>University Leipzig, AKSW Maven2 Repository</name>
-  <url>http://maven.aksw.org/archiva/repository/internal</url>
+  <url>http://maven.aksw.org/archiva/repository/snapshots</url>
 </repository>
 ```
  <span>2</span>. Add dependency to your pom.xml
