@@ -7,5 +7,6 @@
 * [[SPARQL2NL]]
 * [[AVATAR]]
 * [[ASSESS]]
+* [[OWL2NL]]
 
 #### Licenses
