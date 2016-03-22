@@ -1,31 +1,23 @@
 ### About
-Triple2NL allows for converting triples into natural language.
+OWL2NL allows for converting OWL axioms into natural language.
 ### Example
-Suppose we have the following triples about a famous theoretical physicist, below shown in [Turtle syntax](http://www.w3.org/TR/turtle/)
-``` xml
-@prefix : <http://dbpedia.org/resource/>
-@prefix dbo: <http://dbpedia.org/ontology/>
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#>
-
-:Albert_Einstein a dbo:Scientist;
-                 dbo:birthPlace :Ulm;
-                 dbo:birthDate "1879-03-14"^^xsd:date.
-
+Suppose we have the following axioms in [Description Logic](https://en.wikipedia.org/wiki/Description_logic) syntax:
 ```
-Triple2NL will convert the first triple into
-> Albert Einstein is a scientist.
+∃ hasDegree.⊤ ⊑ Person
+Parent ≡ Animal ⊓ (≥ 1 hasChildren.⊤)
+Student ≡ Person ⊓ (∃ hasHabitat.University) ⊓ (∃ isHardWorking.{true})
+```
+OWL2NL will convert the first axiom into
+> Everything that has a degree is a person.
 
 the second one into
 
-> Albert Einstein's birth place is Ulm.
+> Every parent is an animal that has at least 1 child.
 
 and the last one into
 
-> Albert Einstein's birth date is March 14, 1879.
+> Every student is a person that has as habitat an university and that is hard working.
 
-There is also the (very preliminary) option to convert all triples at once, which results in
-
-> Albert Einstein is a scientist, whose's birth place is Ulm and whose's birth date is March 14, 1879.
 
 ### Setup
 
@@ -64,18 +56,15 @@ Afterwards you have to add the dependency to your pom.xml
 
 ### Usage
 ``` java
-//create the triple we want to convert by using JENA API
-Triple t = Triple.create(
-			 NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
-			 NodeFactory.createURI("http://dbpedia.org/ontology/birthPlace"),
-			 NodeFactory.createURI("http://dbpedia.org/resource/Ulm"));
+// the ontology we're working on
+OWLOntology ontology = ...
 
-//set up the SPARQL endpoint, in our case it's DBpedia
-SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
+// the axiom we want to convert
+OWLAxiom axiom = ...
 
-//create the triple converter
-TripleConverter converter = new TripleConverter(endpoint);
-
-//convert the triple into natural language
-String text = converter.convertTripleToText(t);
+// create the axiom converter
+OWLAxiomConverter converter = new OWLAxiomConverter(ontology);
+		
+// convert the axiom into natural language
+String text = converter.convert(axiom);
 ```
