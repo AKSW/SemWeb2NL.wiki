@@ -41,7 +41,7 @@ Afterwards you have to add the dependency to your pom.xml
 <dependency>
   <groupId>org.aksw</groupId>
   <artifactId>Triple2NL</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
 #### Using Maven Release
@@ -58,7 +58,7 @@ Afterwards you have to add the dependency to your pom.xml
 <dependency>
   <groupId>org.aksw.semweb2nl</groupId>
   <artifactId>Triple2NL</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
 
