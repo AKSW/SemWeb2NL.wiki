@@ -19,7 +19,7 @@ Afterwards you have to add the dependency to your pom.xml
 <dependency>
   <groupId>org.aksw.semweb2nl</groupId>
   <artifactId>AVATAR</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
 #### Using Maven Release
@@ -34,9 +34,9 @@ Afterwards you have to add the dependency to your pom.xml
  <span>2</span>. Add dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw</groupId>
+  <groupId>org.aksw.semweb2nl</groupId>
   <artifactId>AVATAR</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
 ### Usage
