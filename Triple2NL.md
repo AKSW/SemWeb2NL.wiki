@@ -52,6 +52,12 @@ Afterwards you have to add the dependency to your pom.xml
   <name>University Leipzig, AKSW Maven2 Repository</name>
   <url>http://maven.aksw.org/archiva/repository/snapshots</url>
 </repository>
+
+<repository>
+  <id>maven.aksw.internal</id>
+  <name>University Leipzig, AKSW Maven2 Internal Repository</name>
+  <url>http://maven.aksw.org/archiva/repository/internal</url>
+</repository>
 ```
  <span>2</span>. Add dependency to your pom.xml
 ```xml
