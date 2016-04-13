@@ -46,16 +46,43 @@ Afterwards you have to add the dependency to your pom.xml
 </dependency>
 ```
 ### Usage
+From Java
 ``` java
-//set up the SPARQL endpoint, in our case it's DBpedia
+// set up the SPARQL endpoint, in our case it's DBpedia
 SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 
-//create the verbalizer used to generate the textual summarization
+// create the verbalizer used to generate the textual summarization
 Verbalizer verbalizer = new Verbalizer(endpoint);
 
-//define the entity to summarize
-Individual ind = new Individual("http://dbpedia.org/resource/Albert_Einstein");
+// define the entity to summarize
+OWLIndividual ind = new OWLNamedIndividualImpl(IRI.create("http://dbpedia.org/resource/Albert_Einstein"));
 
-//compute summarization of the entity and verbalize it
+// compute summarization of the entity and verbalize it
 String summary = verbalizer.summarize(ind);
 ```
+
+Alternatively, you can use the main class `org.aksw.avatar.Verbalizer` with the following options:
+```
+Option (* = required)     Description                         
+---------------------     -----------                         
+-?, -h                    show help                           
+-c, --class <URI>         Optionally, you can specify a class 
+                            which is supposed to be the most  
+                            common type of the entity to      
+                            summarize.                        
+--cache                   Path to cache directory. If not set,
+                            the operating system temporary    
+                            directory will be used. (default: 
+                            /tmp)                             
+* -e, --endpoint <URL>    SPARQL endpoint URL to be used.     
+-g, --graph               URI of default graph for queries on 
+                            SPARQL endpoint.                  
+* -i, --individual <URI>  The URI of the entity to summarize. 
+```
+e.g. to summarize the entity `` from DBpedia, you can use
+```
+-e http://dbpedia.org/sparql
+-g http://dbpedia.org
+-i http://dbpedia.org/resource/Albert_Einstein
+-c http://dbpedia.org/ontology/Scientist
+-p http://dbpedia.org/ontology/Person
