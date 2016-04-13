@@ -55,7 +55,8 @@ SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 Verbalizer verbalizer = new Verbalizer(endpoint);
 
 // define the entity to summarize
-OWLIndividual ind = new OWLNamedIndividualImpl(IRI.create("http://dbpedia.org/resource/Albert_Einstein"));
+OWLIndividual ind = new OWLNamedIndividualImpl(
+                         IRI.create("http://dbpedia.org/resource/Albert_Einstein"));
 
 // compute summarization of the entity and verbalize it
 String summary = verbalizer.summarize(ind);
@@ -79,7 +80,7 @@ Option (* = required)     Description
                             SPARQL endpoint.                  
 * -i, --individual <URI>  The URI of the entity to summarize. 
 ```
-e.g. to summarize the entity `` from DBpedia, you can use
+e.g. to summarize the entity `http://dbpedia.org/resource/Albert_Einstein` from DBpedia, you can use
 ```
 -e http://dbpedia.org/sparql
 -g http://dbpedia.org
