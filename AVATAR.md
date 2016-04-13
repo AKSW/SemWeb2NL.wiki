@@ -78,7 +78,10 @@ Option (* = required)     Description
 * -e, --endpoint <URL>    SPARQL endpoint URL to be used.     
 -g, --graph               URI of default graph for queries on 
                             SPARQL endpoint.                  
-* -i, --individual <URI>  The URI of the entity to summarize. 
+* -i, --individual <URI>  The URI of the entity to summarize.
+-p, --persontypes         Optionally, you can specify the      
+                            classes that denote persons in your
+                            knowledge base. 
 ```
 e.g. to summarize the entity `http://dbpedia.org/resource/Albert_Einstein` from DBpedia, you can use
 ```
