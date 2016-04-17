@@ -36,7 +36,7 @@ git clone https://github.com/AKSW/SemWeb2NL.git
 cd SemWeb2NL
 mvn clean install
 ```
-Afterwards you have to add the dependency to your pom.xml
+Afterwards, you have to add the dependency to your pom.xml
 ```xml
 <dependency>
   <groupId>org.aksw</groupId>
@@ -85,5 +85,5 @@ SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 TripleConverter converter = new TripleConverter(endpoint);
 
 // convert the triple into natural language
-String text = converter.convertTripleToText(t);
+String text = converter.convert(t);
 ```
