@@ -70,18 +70,20 @@ Afterwards you have to add the dependency to your pom.xml
 
 ### Usage
 ``` java
-//create the triple we want to convert by using JENA API
+// create the triple we want to convert by using JENA API
 Triple t = Triple.create(
 			 NodeFactory.createURI("http://dbpedia.org/resource/Albert_Einstein"),
 			 NodeFactory.createURI("http://dbpedia.org/ontology/birthPlace"),
 			 NodeFactory.createURI("http://dbpedia.org/resource/Ulm"));
 
-//set up the SPARQL endpoint, in our case it's DBpedia
+// Optionally, we can declare a knowledge base that contains the triple.
+// This can be useful during the verbalization process, e.g. the KB could contain labels for entities.
+// Here, we use the DBpedia SPARQL endpoint.
 SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
 
-//create the triple converter
+// create the triple converter
 TripleConverter converter = new TripleConverter(endpoint);
 
-//convert the triple into natural language
+// convert the triple into natural language
 String text = converter.convertTripleToText(t);
 ```
