@@ -39,8 +39,8 @@ mvn clean install
 Afterwards, you have to add the dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw</groupId>
-  <artifactId>Triple2NL</artifactId>
+  <groupId>org.aksw.semweb2nl</groupId>
+  <artifactId>triple2nl</artifactId>
   <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
@@ -63,7 +63,7 @@ Afterwards, you have to add the dependency to your pom.xml
 ```xml
 <dependency>
   <groupId>org.aksw.semweb2nl</groupId>
-  <artifactId>Triple2NL</artifactId>
+  <artifactId>triple2nl</artifactId>
   <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
