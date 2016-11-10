@@ -40,6 +40,26 @@ Afterwards, you have to add the dependency to your pom.xml
   <version>0.1-SNAPSHOT</version>
 </dependency>
 ```
+
 ### Usage
+``` java
+// this string represents the SPARQL query
+String queryString = "..." ;
+
+// create the SPARQL query we want to convert by using JENA API
+Query q = QueryFactory.create(queryString);
+
+// We declare the knowledge base that contains the entities of the query.
+// This can be useful during the verbalization process, e.g. the KB could contain labels for entities.
+// Here, we use the DBpedia SPARQL endpoint.
+SparqlEndpoint endpoint = SparqlEndpoint.getEndpointDBpedia();
+
+// create the SPARQL query converter
+SimpleNLGwithPostprocessing converter = new SimpleNLGwithPostprocessing(endpoint);
+
+// convert the SPARQL query into natural language
+String text = converter.getNLR(q);
+```
+
 ### Limitations
 Currently, we only support SELECT and ASK queries.
