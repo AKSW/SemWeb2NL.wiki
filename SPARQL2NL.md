@@ -5,16 +5,16 @@ SPARQL2NL allows for converting SPARQL queries into natural language.
 #### From Source
 To install Triple2NL you need to download it via [Git](http://en.wikipedia.org/wiki/Git_(software)) and install it via [Maven](http://maven.apache.org/).
 ```bash
-git clone https://github.com/AKSW/SemWeb2NL.git
-cd SemWeb2NL
+git clone https://github.com/dice-group/LD2NL.git
+cd LD2NL
 mvn clean install
 ```
 Afterwards, you have to add the dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw.semweb2nl</groupId>
+  <groupId>org.dice-research</groupId>
   <artifactId>sparql2nl</artifactId>
-  <version>0.1-SNAPSHOT</version>
+  <version>0.2.0-SNAPSHOT</version>
 </dependency>
 ```
 #### Using Maven Release
@@ -35,9 +35,9 @@ Afterwards, you have to add the dependency to your pom.xml
  <span>2</span>. Add dependency to your pom.xml
 ```xml
 <dependency>
-  <groupId>org.aksw.semweb2nl</groupId>
+  <groupId>org.dice-research</groupId>
   <artifactId>sparql2nl</artifactId>
-  <version>0.1-SNAPSHOT</version>
+  <version>0.2.0-SNAPSHOT</version>
 </dependency>
 ```
 
